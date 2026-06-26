@@ -53,19 +53,20 @@ export default function Hero() {
               </div>
 
               <div className="text-6xl lg:text-7xl text-white mt-2">
-                Directly To Buyers
+                To African Buyers
               </div>
 
             </h1>
 
             <p className="mt-10 text-zinc-300 text-xl max-w-xl">
-              Reduce costs, eliminate middlemen,
-              access factory pricing and scale across Africa.
+              Source directly from verified manufacturers, submit RFQs,
+              negotiate factory pricing, and scale procurement 
+              across Africa through one trusted digital platform.
             </p>
 
             <div className="flex flex-wrap gap-4 mt-10">
               <button className="bg-red-600 px-8 py-4">
-                Start Buying
+                Explore Marketplace
               </button>
 
               <button className="border border-zinc-700 px-8 py-4">
@@ -73,7 +74,7 @@ export default function Hero() {
               </button>
 
               <button className="bg-white text-black px-8 py-4">
-                Join as Investor
+                Request a Quote
               </button>
             </div>
           </div>

@@ -58,7 +58,7 @@ export default function Footer() {
 
         <div className="border-t border-zinc-800 mt-16 pt-8 text-zinc-500">
           © 2026 Cutrate Partners. All rights reserved.
-          Built with ❤️ by <a href="https://www.linkedin.com/in/naira-technologies/" className="text-red-600">Naira Technologies</a>.
+          Built with ❤️ by <a href="https://www.linkedin.com/in/naira360-cloud-technologies-ltd/" className="text-red-600">Naira Technologies</a>.
         </div>
 
       </div>

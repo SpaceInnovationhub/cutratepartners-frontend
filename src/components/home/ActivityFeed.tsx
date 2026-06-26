@@ -1,23 +1,20 @@
 const activities = [
   {
-    title: "RFQ Posted",
-    desc: "Buyer from Lagos requested 50 tons of steel rods",
-    time: "2 minutes ago",
+    title: "London Juice Factory Ltd",
+    description: "Strategic Manufacturing Partner - United Kingdom",
+    tag: "Strategic Partner",
   },
+
   {
-    title: "Quote Submitted",
-    desc: "Manufacturer from Aba responded",
-    time: "5 minutes ago",
+    title: "LONGi Green Energy",
+    description: "Verified Solar Manufacturer - China",
+    tag: "Verified",
   },
+
   {
-    title: "Investor Interest",
-    desc: "UK investor viewed opportunity",
-    time: "11 minutes ago",
-  },
-  {
-    title: "Group Buy Started",
-    desc: "300 businesses joined fertilizer purchase",
-    time: "18 minutes ago",
+    title: "Solar Panels Procurement",
+    description: "500 Monocrystalline Solar Panels Required",
+    tag: "Open RFQ",
   },
 ];
 
@@ -48,12 +45,12 @@ export default function ActivityFeed() {
                 </h3>
 
                 <span className="text-sm text-zinc-500">
-                  {activity.time}
+                  {activity.tag}
                 </span>
               </div>
 
               <p className="mt-2 text-zinc-400">
-                {activity.desc}
+                {activity.description}
               </p>
             </div>
           ))}
